@@ -17,6 +17,7 @@ Because we are only using Oracle and the built-in Derby database, we decided in 
 In particular, drivers and helper libraries for the following databases were removed:
 
  - Apache Cassandra (Thrift / Hector)
+ - MongoDB
  - Sybase
  - PostgreSQL
  - MySQL
