@@ -54,6 +54,9 @@ This behavior change can be controlled (not really tested, though) with the bool
 
 This fork contains the last version of Jim Talbut's "SpudSoft Excel Emitter". This version contains some enhancements and bug fixes which are still not included in the official BIRT repo.
 
+Update (May 2024): I think that the next release BIRT 4.16 will contain most of the functionality of this fork - and some improvements.
+Probably I will update this fork sooner or later to use the "official" code for the Excel emitter, because the differences in code make maintaining it quite hard.
+
 ### Kind of a "vertical tab stop" (PDF emitter only)
 
 Sometimes, a summary or something like that should be at the bottom of the page instead of directly below a table, e.g. starting at exactly 170mm from the page's top. Note that I don't mean a page footer! 
